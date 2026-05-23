@@ -1,0 +1,7 @@
+venv/
+.env
+monitor.log
+last_state.txt
+last_content.txt
+__pycache__/
+*.pyc
